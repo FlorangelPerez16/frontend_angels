@@ -66,7 +66,7 @@ const EstadoSolicitudes = () => {
       <td className="border px-2 py-2">{formatearFecha(servicio.fecha_inicio)}</td>
       <td className="border px-2 py-2">{formatearFecha(servicio.fecha_entrega)}</td>
       
-      {/* ✅ Ahora bien colocados */}
+     
       <td className="border px-2 py-2">{servicio.progreso || 'Sin progreso aún'}</td>
       <td className="border px-2 py-2">{servicio.comentarios_admin || 'Sin comentarios aún'}</td>
     </tr>
